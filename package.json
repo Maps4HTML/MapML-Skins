@@ -1,0 +1,21 @@
+{
+  "name": "mapml-skins",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Prototype custom control sets (skins) for <mapml-viewer>, built only on its public API, to find what the API and CSS need.",
+  "license": "W3C",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Maps4HTML/MapML-Skins.git"
+  },
+  "scripts": {
+    "build:mapml": "cd ../mapml.js && npx grunt default",
+    "serve": "node scripts/serve.mjs",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@maps4html/mapml": "file:../mapml.js",
+    "@playwright/test": "^1.65.2"
+  }
+}
