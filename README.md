@@ -32,6 +32,22 @@ native implementation.
   specs (`*.test.js`).
 - `scripts/serve.mjs`: the static server the pages and tests use.
 
+## Workspace
+
+This is not a monorepo. [mapml-skins.code-workspace](mapml-skins.code-workspace)
+is a VS Code multi-root workspace that opens this repository with four
+sibling checkouts, each in the same parent folder as this one:
+
+| Folder                | Repository                                                                        |
+| --------------------- | --------------------------------------------------------------------------------- |
+| `mapml.js`            | [Maps4HTML/MapML.js](https://github.com/Maps4HTML/MapML.js)                       |
+| `mapml-extension`     | [Maps4HTML/mapml-extension](https://github.com/Maps4HTML/mapml-extension)         |
+| `MapML-Specification` | [Maps4HTML/MapML-Specification](https://github.com/Maps4HTML/MapML-Specification) |
+| `web-map-doc`         | [Maps4HTML/web-map-doc](https://github.com/Maps4HTML/web-map-doc)                 |
+
+Only `mapml.js` is a dependency (see below); the others are there for
+reference and for changes the skins call for.
+
 ## MapML.js
 
 MapML.js is a `file:../mapml.js` dev dependency: a symlink to a MapML.js

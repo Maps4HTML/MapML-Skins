@@ -1,0 +1,24 @@
+{
+	"folders": [
+		{
+			"name": "MapML-Skins",
+			"path": "."
+		},
+		{
+			"name": "mapml-extension",
+			"path": "../mapml-extension"
+		},
+		{
+			"name": "MapML-Specification",
+			"path": "../MapML-Specification"
+		},
+		{
+			"name": "mapml.js",
+			"path": "../mapml.js"
+		},
+		{
+			"name": "web-map-doc",
+			"path": "../web-map-doc"
+		}
+	]
+}
